@@ -1,0 +1,7 @@
+load_program("deneme.txt")
+print(read_byte(0), read_byte(1), read_byte(2))
+write_byte(10, 99)
+print(get_changed_memory())
+
+14 A3  # ilk iki bayt (20 ve 163)
+C0 00  # HALT komutu (192 ve 0)
