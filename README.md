@@ -2,3 +2,7 @@
 | Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
 | :--- | :--- | :--- | :--- |
 | 10.12.2026 | Muhammed Sinan Dokuz (Rol A) | 256 hücreli bellek listeleri eklendi | https://github.com/SinanDokuz1475/Vole-Simulator/commit/b8e0d2c048c2db5b118d6d17fde8a8e91af0f4da |
+
+| Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
+| :--- | :--- | :--- | :--- |
+| 11.12.2026 | Muhammed Sinan Dokuz (Rol A) | read_byte ve write_byte fonksiyonları tanımlandı ve çıktıları test edildi (yazılı olarak) | https://github.com/SinanDokuz1475/Vole-Simulator/commit/483e8088719cfa08a0b5c31bb38f69b659544e8e |
