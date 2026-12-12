@@ -13,4 +13,4 @@
 
 | Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
 | :--- | :--- | :--- | :--- |
-| 12.12.2026 Saat 19.14 | Halil İbrahim Görhan (Rol B) | run_cpu(start_pc, trace) fonksiyonu tanımlandı. Program sayacı (PC) başlatıldı. Bellekten komut getirme (instruction fetching) işleminin uygulanmasına başlandı | 
+| 12.12.2026 Saat 19.14 | Halil İbrahim Görhan (Rol B) | run_cpu(start_pc, trace) fonksiyonu tanımlandı. Program sayacı (PC) başlatıldı. Bellekten komut getirme (instruction fetching) işleminin uygulanmasına başlandı | https://github.com/SinanDokuz1475/Vole-Simulator/blob/main/cpu.py
