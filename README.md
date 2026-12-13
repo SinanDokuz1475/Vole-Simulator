@@ -18,3 +18,8 @@
 | Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
 | :--- | :--- | :--- | :--- |
 | 13.12.2026 Saat 17.33 | Muhammed Sinan Dokuz (Rol A) | vole.py dosyasına run_program ve print_state eklendi  | https://github.com/SinanDokuz1475/Vole-Simulator/commit/ee9a50d8e8cec42f532e935e353a46171f57a997
+
+
+| Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
+| :--- | :--- | :--- | :--- |
+| 13.12.2026 Saat 23.40 | Hüseyin Uçar (Rol C) | float8.py dosyasına unpack_float8 ve pack_float8 fonksiyonları tanımlandı  | https://github.com/SinanDokuz1475/Vole-Simulator/commit/3ddae576a2bf5b6d22e9a0cd8c98e4e5fd114e29
