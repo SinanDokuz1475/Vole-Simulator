@@ -5,4 +5,12 @@
 
 | Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
 | :--- | :--- | :--- | :--- |
-| 11.12.2026 | Muhammed Sinan Dokuz (Rol A) | read_byte ve write_byte fonksiyonları tanımlandı ve çıktıları test edildi (yazılı olarak) | https://github.com/SinanDokuz1475/Vole-Simulator/commit/483e8088719cfa08a0b5c31bb38f69b659544e8e |
+| 11.12.2026 12.50 | Muhammed Sinan Dokuz (Rol A) | read_byte ve write_byte fonksiyonları tanımlandı ve çıktıları test edildi (yazılı olarak) | https://github.com/SinanDokuz1475/Vole-Simulator/commit/483e8088719cfa08a0b5c31bb38f69b659544e8e |
+
+| Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
+| :--- | :--- | :--- | :--- |
+| 11.12.2026 Saat 19.58 | Muhammed Sinan Dokuz (Rol A) | memory.py modülü tamamlandı (Çalıştığı test edildi ve test etmek için deneme.txt eklendi) | https://github.com/SinanDokuz1475/Vole-Simulator/commit/5dfc61290c8f978462644aa07b5c6ff926682b94
+
+| Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
+| :--- | :--- | :--- | :--- |
+| 12.12.2026 Saat 19.14 | Halil İbrahim Görhan (Rol B) | run_cpu(start_pc, trace) fonksiyonu tanımlandı. Program sayacı (PC) başlatıldı. Bellekten komut getirme (instruction fetching) işleminin uygulanmasına başlandı | https://github.com/SinanDokuz1475/Vole-Simulator/blob/main/cpu.py
