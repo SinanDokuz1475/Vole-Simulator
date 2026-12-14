@@ -26,4 +26,4 @@
 
 | Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
 | :--- | :--- | :--- | :--- |
-| 14.12.2026 Saat 22.30 | Halil İbrahim Görhan (Rol B) | cpu değişkeni oluşturuldu, reset ve step fonksiyonları yazıldı |
+| 14.12.2026 Saat 22.30 | Halil İbrahim Görhan (Rol B) | cpu değişkeni oluşturuldu, reset ve step fonksiyonları yazıldı | https://github.com/SinanDokuz1475/Vole-Simulator/blob/main/cpu.py
