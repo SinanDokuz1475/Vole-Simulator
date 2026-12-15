@@ -9,17 +9,25 @@ def run_program(file_name):
     try:
         while not cpu.halted:
             cpu.step()
-    except float8.FloatOverflowError as e:
-        print(e)
+    except float8.FloatOverflowError:
+        if not cpu.stop_reason:
+            cpu.stop_reason = f"FLOAT OVERFLOW at PC={cpu.pc:02X}"
         cpu.halted = True
 
 def print_state():
-    print("=== FINAL STATE ===")
-    print("Registers:")
+    print("OUTPUT:")
+    if not cpu.outputs:
+        print("None")
+    else:
+        for item in cpu.outputs:
+            print(item)
+    print("\nFINAL STATE:")
+    if cpu.stop_reason:
+        print(cpu.stop_reason)
     for i in range(16):
         print(f"R{i:X}: {cpu.registers[i]:02X}") 
 
-    print("\nChanged Memory :")
+    print("\nChanged Memory:")
     degisenler = memory.get_changed_memory()
     if not degisenler:
         print("None")
