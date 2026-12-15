@@ -16,7 +16,7 @@ def reset():
     halted = False
     halt_reason = None
     ir = 0
-    overlflow = False
+    overflow = False
 
 def step():
     global pc, halted, halt_reason, ir, overflow
