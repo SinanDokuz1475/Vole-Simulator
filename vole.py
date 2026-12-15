@@ -1,12 +1,17 @@
 import memory
 import cpu
 import sys
+import float8
 
 def run_program(file_name):
     memory.load_program(file_name)
     cpu.reset()
-    while not cpu.halted:
-        cpu.step()
+    try:
+        while not cpu.halted:
+            cpu.step()
+    except float8.FloatOverflowError as e:
+        print(e)
+        cpu.halted = True
 
 def print_state():
     print("=== FINAL STATE ===")
