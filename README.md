@@ -26,4 +26,30 @@
 
 | Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
 | :--- | :--- | :--- | :--- |
-| 14.12.2026 Saat 22.30 | Halil İbrahim Görhan (Rol B) | cpu değişkeni oluşturuldu, reset ve step fonksiyonları yazıldı |
+| 14.12.2026 Saat 22.30 | Halil İbrahim Görhan (Rol B) | cpu değişkeni oluşturuldu, reset ve step fonksiyonları yazıldı | https://github.com/SinanDokuz1475/Vole-Simulator/blob/main/cpu.py
+
+| Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
+| :--- | :--- | :--- | :--- |
+| 15.12.2026 Saat 00.54 | Hüseyin Uçar (Rol C) | float8.py dosyasına add_float8 ve format_float8 fonksiyonları tanımlandı | https://github.com/SinanDokuz1475/Vole-Simulator/commit/36ee76e6eb1d9847dabe000d7d1dd191daa8da7d
+
+
+| Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
+| :--- | :--- | :--- | :--- |
+| 15.12.2026 Saat 09.39 | Muhammed Sinan Dokuz (Rol A) | vole.py modülü tamamlandı  | https://github.com/SinanDokuz1475/Vole-Simulator/commit/f2740197b1c81555afc88e1f2830b5ccce95b5ee
+
+| Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
+| :--- | :--- | :--- | :--- |
+| 15.12.2026 Saat 15.56 | Hüseyin Uçar (Rol C) | Kayan nokta kesme hatası (test_float_truncation.txt) ve taşma (test_float_overflow.txt) test programları oluşturuldu, beklenen çıktıları elle hesaplandı | https://github.com/SinanDokuz1475/Vole-Simulator/commit/0b67669faa1979c3ef4137e891f6731169db17d9
+
+| Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
+| :--- | :--- | :--- | :--- |
+| 15.12.2026 Saat 17.06 | Hüseyin Uçar (Rol C) | Otomatik test çalıştırıcı (run_tests.py) ve kayan nokta testleri için beklenen çıktı (.expected) dosyaları eklendi | https://github.com/SinanDokuz1475/Vole-Simulator/commit/b46ca5f57eb260a9633e499853cbf8d039b3f2dc
+
+| Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
+| :--- | :--- | :--- | :--- |
+| 15.12.2026 Saat 17.40 | Muhammed Sinan Dokuz (Rol A) | memory.py deki hatalar giderildi  | https://github.com/SinanDokuz1475/Vole-Simulator/commit/5e62ec03fb523dea5929321e8a2f018957d4df58
+
+| Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
+| :--- | :--- | :--- | :--- |
+| 15.12.2026 Saat 18.05 | Muhammed Sinan Dokuz (Rol A) | vole.py deki hatalar düzeltildi  | https://github.com/SinanDokuz1475/Vole-Simulator/commit/aea270b74a70b286da4b451fd3f33b8904f90d36
+

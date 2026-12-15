@@ -1,0 +1,4 @@
+; Test C2: Floating-point overflow test (7.5 + 7.5 -> exponent 4 > 3 -> FLOAT OVERFLOW)
+00: 217F    ; R1 <- 7F (7.5)
+02: 6211    ; R2 <- R1 + R1 -> FLOAT OVERFLOW at PC=02
+04: C000    ; HALT (not reached)
