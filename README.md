@@ -44,3 +44,7 @@
 | Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
 | :--- | :--- | :--- | :--- |
 | 15.12.2026 Saat 17.06 | Hüseyin Uçar (Rol C) | Otomatik test çalıştırıcı (run_tests.py) ve kayan nokta testleri için beklenen çıktı (.expected) dosyaları eklendi | https://github.com/SinanDokuz1475/Vole-Simulator/commit/b46ca5f57eb260a9633e499853cbf8d039b3f2dc
+
+| Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
+| :--- | :--- | :--- | :--- |
+| 15.12.2026 Saat 17.40 | Muhammed Sinan Dokuz (Rol A) | memory.py deki hatalar giderildi  | https://github.com/SinanDokuz1475/Vole-Simulator/commit/5e62ec03fb523dea5929321e8a2f018957d4df58
