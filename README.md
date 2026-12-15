@@ -56,3 +56,7 @@
 | Tarih | Üye (Rol) | Yapılan İş | Commit linki |
 | :--- | :--- | :--- | :--- |
 | 15.12.2026 Saat 21.44 | Halil İbrahim Görhan (Rol B) | cpu komutarı tamamlandı, dolaylı bellek işlemleri kontrol edildi, 1000 komut sınırı düzenlendi | https://github.com/SinanDokuz1475/Vole-Simulator/blob/main/cpu.py
+
+| Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
+| :--- | :--- | :--- | :--- |
+| 15.12.2026 22.24| Muhammed Sinan Dokuz (Rol A) |vole.py ( son eklemeler tamamlandı) |https://github.com/SinanDokuz1475/Vole-Simulator/commit/d5386e91080952e1a29eeb539834b9ebff47ae70 |
