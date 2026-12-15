@@ -1,0 +1,11 @@
+; Test C1: Floating-point addition, truncation (2.5 + 0.125 = 2.5) and signed addition (2.5 + -1.25 = 1.25)
+00: 216A    ; R1 <- 6A (2.5)
+02: 2228    ; R2 <- 28 (0.125)
+04: 6312    ; R3 <- R1 + R2 (float) -> 6A (truncated)
+06: F300    ; print R3 in hex -> 6A
+08: F303    ; print R3 as float -> 2.5
+0A: 24DA    ; R4 <- DA (-1.25)
+0C: 6534    ; R5 <- R3 + R4 (float) -> 5A (1.25)
+0E: F500    ; print R5 in hex -> 5A
+10: F503    ; print R5 as float -> 1.25
+12: C000    ; HALT
