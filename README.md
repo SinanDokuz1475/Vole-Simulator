@@ -31,3 +31,8 @@
 | Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
 | :--- | :--- | :--- | :--- |
 | 15.12.2026 Saat 00.54 | Hüseyin Uçar (Rol C) | float8.py dosyasına add_float8 ve format_float8 fonksiyonları tanımlandı | https://github.com/SinanDokuz1475/Vole-Simulator/commit/36ee76e6eb1d9847dabe000d7d1dd191daa8da7d
+
+
+| Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
+| :--- | :--- | :--- | :--- |
+| 15.12.2026 Saat 09.39 | Muhammed Sinan Dokuz (Rol A) | vole.py modülü tamamlandı  | https://github.com/SinanDokuz1475/Vole-Simulator/commit/f2740197b1c81555afc88e1f2830b5ccce95b5ee
