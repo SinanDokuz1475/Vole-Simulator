@@ -36,3 +36,7 @@
 | Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
 | :--- | :--- | :--- | :--- |
 | 15.12.2026 Saat 09.39 | Muhammed Sinan Dokuz (Rol A) | vole.py modülü tamamlandı  | https://github.com/SinanDokuz1475/Vole-Simulator/commit/f2740197b1c81555afc88e1f2830b5ccce95b5ee
+
+| Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
+| :--- | :--- | :--- | :--- |
+| 15.12.2026 Saat 15.56 | Hüseyin Uçar (Rol C) | Kayan nokta kesme hatası (test_float_truncation.txt) ve taşma (test_float_overflow.txt) test programları oluşturuldu, beklenen çıktıları elle hesaplandı | https://github.com/SinanDokuz1475/Vole-Simulator/commit/0b67669faa1979c3ef4137e891f6731169db17d9
