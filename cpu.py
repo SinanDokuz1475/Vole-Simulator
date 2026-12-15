@@ -135,7 +135,7 @@ def step():
 
     elif opcode == 0xC:
         halted = True
-        halt_reason = "HALT"
+        halt_reason = f"HALT at PC={komut_pc:02X}"
         stop_reason = halt_reason
 
     elif opcode == 0x0:
