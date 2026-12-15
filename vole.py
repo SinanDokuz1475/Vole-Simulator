@@ -1,5 +1,6 @@
 import memory
 import cpu
+import sys
 
 def run_program(file_name):
     memory.load_program(file_name)
@@ -21,3 +22,16 @@ def print_state():
     else:
         for adres, deger in degisenler.items():
             print(f"{adres:02X}: {deger:02X}")
+
+def main():
+    if len(sys.argv) > 1:
+        file_name = sys.argv[1]
+    else:
+        file_name = input("Program dosya adını girin: ").strip()
+
+    run_program(file_name)
+    print_state()
+
+
+if __name__ == "__main__":
+    main()
