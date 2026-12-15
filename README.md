@@ -40,3 +40,7 @@
 | Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
 | :--- | :--- | :--- | :--- |
 | 15.12.2026 Saat 15.56 | Hüseyin Uçar (Rol C) | Kayan nokta kesme hatası (test_float_truncation.txt) ve taşma (test_float_overflow.txt) test programları oluşturuldu, beklenen çıktıları elle hesaplandı | https://github.com/SinanDokuz1475/Vole-Simulator/commit/0b67669faa1979c3ef4137e891f6731169db17d9
+
+| Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
+| :--- | :--- | :--- | :--- |
+| 15.12.2026 Saat 17.06 | Hüseyin Uçar (Rol C) | Otomatik test çalıştırıcı (run_tests.py) ve kayan nokta testleri için beklenen çıktı (.expected) dosyaları eklendi | https://github.com/SinanDokuz1475/Vole-Simulator/commit/b46ca5f57eb260a9633e499853cbf8d039b3f2dc
