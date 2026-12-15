@@ -48,3 +48,8 @@
 | Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
 | :--- | :--- | :--- | :--- |
 | 15.12.2026 Saat 17.40 | Muhammed Sinan Dokuz (Rol A) | memory.py deki hatalar giderildi  | https://github.com/SinanDokuz1475/Vole-Simulator/commit/5e62ec03fb523dea5929321e8a2f018957d4df58
+
+| Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
+| :--- | :--- | :--- | :--- |
+| 15.12.2026 Saat 18.05 | Muhammed Sinan Dokuz (Rol A) | vole.py deki hatalar düzeltildi  | https://github.com/SinanDokuz1475/Vole-Simulator/commit/aea270b74a70b286da4b451fd3f33b8904f90d36
+
