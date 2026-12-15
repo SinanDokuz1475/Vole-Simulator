@@ -25,7 +25,7 @@ def print_state():
     for i in range(16):
         print(f"R{i:X}: {cpu.registers[i]:02X}") 
 
-    print("\nChanged Memory:")
+    print("Changed Memory:")
     degisenler = memory.get_changed_memory()
     if not degisenler:
         print("None")
