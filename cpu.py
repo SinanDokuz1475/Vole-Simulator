@@ -134,9 +134,9 @@ def step():
             outputs.append(float8.format_float8(val))
 
     elif opcode == 0xC:
-        halted = True
-        halt_reason = f"HALT at PC={komut_pc:02X}"
-        stop_reason = halt_reason
+            halted = True
+            halt_reason = f"HALT at PC={komut_pc:02X}"
+            stop_reason = halt_reason
 
     elif opcode == 0x0:
         halted = True

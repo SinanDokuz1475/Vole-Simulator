@@ -60,3 +60,7 @@
 | Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
 | :--- | :--- | :--- | :--- |
 | 15.12.2026 22.24| Muhammed Sinan Dokuz (Rol A) |vole.py ( son eklemeler tamamlandı) |https://github.com/SinanDokuz1475/Vole-Simulator/commit/d5386e91080952e1a29eeb539834b9ebff47ae70 |
+
+| Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
+| :--- | :--- | :--- | :--- |
+| 16.12.2026 11.50| Muhammed Sinan Dokuz (Rol A) | Test dosyaları eklendi | https://github.com/SinanDokuz1475/Vole-Simulator/commit/9f520aa9434aa85ec40c91072f29ce773720ebd6 |
