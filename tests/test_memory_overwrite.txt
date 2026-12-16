@@ -1,0 +1,10 @@
+; Test A2: Pre-loaded memory read, negative addition (-20 + 5 = -15) and memory overwrite
+00: 1130    ; R1 <- MEM[30] (EC = -20)
+02: 1231    ; R2 <- MEM[31] (05 = 5)
+04: 5312    ; R3 <- R1 + R2 -> F1 (-15)
+06: 3330    ; MEM[30] <- R3 (overwrite EC with F1)
+08: 1430    ; R4 <- MEM[30] -> F1
+0A: F400    ; print R4 in hex -> F1
+0C: C000    ; HALT at PC=0C
+30: EC
+31: 05
