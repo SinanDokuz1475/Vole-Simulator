@@ -67,4 +67,4 @@
 
 | Tarih | Üye (Rol) | Yapılan İş | Commit linki |
 | :--- | :--- | :--- | :--- |
-| 15.12.2026 Saat 12.44 | Halil İbrahim Görhan (Rol B) | test dosyalarındaki hatalar düzeltilip tamamlandı | 
+| 15.12.2026 Saat 12.44 | Halil İbrahim Görhan (Rol B) | test dosyalarındaki hatalar düzeltilip tamamlandı | https://github.com/SinanDokuz1475/Vole-Simulator/blob/main/tests/test_arithmetic_logic_branch.expected
