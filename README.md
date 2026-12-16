@@ -64,3 +64,7 @@
 | Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
 | :--- | :--- | :--- | :--- |
 | 16.12.2026 11.50| Muhammed Sinan Dokuz (Rol A) | Test dosyaları eklendi | https://github.com/SinanDokuz1475/Vole-Simulator/commit/9f520aa9434aa85ec40c91072f29ce773720ebd6 |
+
+| Tarih | Üye (Rol) | Yapılan İş | Commit linki |
+| :--- | :--- | :--- | :--- |
+| 15.12.2026 Saat 12.44 | Halil İbrahim Görhan (Rol B) | test dosyalarındaki hatalar düzeltilip tamamlandı | 
