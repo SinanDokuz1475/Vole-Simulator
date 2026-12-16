@@ -1,0 +1,24 @@
+OUTPUT:
+63
+5A
+
+FINAL STATE:
+HALT at PC=12
+R0: 00
+R1: 27
+R2: 3C
+R3: 63
+R4: 63
+R5: F7
+R6: 5A
+R7: 00
+R8: 00
+R9: 00
+RA: 00
+RB: 00
+RC: 00
+RD: 00
+RE: 00
+RF: 00
+Changed Memory:
+19: 63

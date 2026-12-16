@@ -53,3 +53,14 @@
 | :--- | :--- | :--- | :--- |
 | 15.12.2026 Saat 18.05 | Muhammed Sinan Dokuz (Rol A) | vole.py deki hatalar düzeltildi  | https://github.com/SinanDokuz1475/Vole-Simulator/commit/aea270b74a70b286da4b451fd3f33b8904f90d36
 
+| Tarih | Üye (Rol) | Yapılan İş | Commit linki |
+| :--- | :--- | :--- | :--- |
+| 15.12.2026 Saat 21.44 | Halil İbrahim Görhan (Rol B) | cpu komutarı tamamlandı, dolaylı bellek işlemleri kontrol edildi, 1000 komut sınırı düzenlendi | https://github.com/SinanDokuz1475/Vole-Simulator/blob/main/cpu.py
+
+| Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
+| :--- | :--- | :--- | :--- |
+| 15.12.2026 22.24| Muhammed Sinan Dokuz (Rol A) |vole.py ( son eklemeler tamamlandı) |https://github.com/SinanDokuz1475/Vole-Simulator/commit/d5386e91080952e1a29eeb539834b9ebff47ae70 |
+
+| Tarih | Üye (Rol) | Yapılan İş | Commit Linki |
+| :--- | :--- | :--- | :--- |
+| 16.12.2026 11.50| Muhammed Sinan Dokuz (Rol A) | Test dosyaları eklendi | https://github.com/SinanDokuz1475/Vole-Simulator/commit/9f520aa9434aa85ec40c91072f29ce773720ebd6 |
